@@ -1,3 +1,7 @@
+## Model
+
+Gemini 3 pro.
+
 ### First propmt
 
 Act as an experienced front-end developer. Create a simple webapp, just an html file and a javascript file, where a user can enter a text and when the user clicks on a button the application shows the text entered but in reverse form; for example if user input is 'AI4Devs', it should return 'sveD4IA'. Add some simple in-line styling.
